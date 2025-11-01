@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super App Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Custom styles for appearance and font */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        
+        :root {
+            --primary-color: #00aaff;
+            --background-start: #0f172a; /* Slate-900 */
+            --background-end: #1e293b;   /* Slate-800 */
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            min-height: 100vh;
+            background: linear-gradient(180deg, var(--background-start), var(--background-end));
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .app-card {
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 10px 15px rgba(0, 0, 0, 0.2);
+            transition: transform 0.2s ease, background-color 0.2s ease;
+        }
+
+        .app-card:hover {
+            transform: translateY(-2px);
+            background-color: rgba(0, 170, 255, 0.15);
+        }
+
+        .open-btn {
+            background-color: var(--primary-color);
+            transition: background-color 0.2s ease, transform 0.1s ease;
+        }
+
+        .open-btn:hover {
+            background-color: #0077cc;
+        }
+        
+        /* Ensure all icons are rendered correctly */
+        [lucide] {
+            stroke: var(--primary-color);
+        }
+
+        /* Specific style for WhatsApp Web note */
+        .whatsapp-note {
+            font-size: 11px; /* Smaller font size */
+            color: #94a3b8; /* Slate-400 */
+            margin-top: 2px;
+        }
+    </style>
+</head>
+<body class="text-white">
+
+    <h1 class="text-3xl sm:text-4xl font-extrabold mb-8 text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-600 tracking-wide">
+        🌐 Super App Hub
+    </h1>
+
+    <div class="w-full max-w-sm flex flex-col space-y-4">
+        
+        <script>
+            const apps = [
+                // Emojis removed from app names
+                ["Facebook", 'https://facebook.com', 'facebook'],
+                ["TikTok", 'https://www.tiktok.com', 'music-2'],
+                ["WhatsApp (Web)", 'https://web.whatsapp.com', 'message-circle'], 
+                ["Instagram", 'https://instagram.com', 'instagram'],
+                ["Google Search", 'https://google.com', 'search'],
+                ["LinkedIn", 'https://www.linkedin.com', 'linkedin'],
+                ["Pinterest", 'https://www.pinterest.com', 'pinterest'],
+                ["Twitter (X)", 'https://twitter.com', 'square-x'],
+                ["Cricbuzz", 'https://m.cricbuzz.com', 'cricket'],
+                ["Discord", 'https://discordapp.com', 'zap'],
+                ["Telegram", 'https://t.me', 'send'],
+                ["YouTube", 'https://m.youtube.com', 'youtube'],
+                ["Amazon", 'https://www.amazon.com', 'shopping-bag'],
+            ];
+
+            function openApp(url) {
+                // Using "_system" for mobile frameworks like AppGyver.
+                window.open(url, "_system"); 
+            }
+
+            document.addEventListener('DOMContentLoaded', () => {
+                const container = document.getElementById('app-list');
+                
+                apps.forEach(([name, url, icon]) => {
+                    const card = document.createElement('div');
+                    card.className = 'app-card bg-slate-800/70 p-4 rounded-xl flex justify-between items-center border border-slate-700/50 cursor-pointer';
+                    
+                    const nameContainer = document.createElement('div');
+                    nameContainer.className = 'flex flex-col';
+
+                    const nameSpan = document.createElement('span');
+                    // Changed innerHTML to display only the name, as the icon is handled by lucide
+                    nameSpan.className = 'text-lg font-medium flex items-center gap-3 text-slate-100';
+                    nameSpan.innerHTML = `<i data-lucide="${icon}" class="w-5 h-5"></i> ${name}`;
+                    
+                    nameContainer.appendChild(nameSpan);
+
+                    // Add a special note for WhatsApp Web access in English
+                    if (name.includes("WhatsApp")) {
+                        const note = document.createElement('p');
+                        note.className = 'whatsapp-note ml-8';
+                        note.textContent = ' (Requires QR Code Scan to use)';
+                        nameContainer.appendChild(note);
+                    }
+                    
+                    const openButton = document.createElement('button');
+                    openButton.className = 'open-btn px-4 py-2 rounded-lg text-white font-semibold shadow-md hover:shadow-lg transition-all text-sm';
+                    openButton.textContent = 'Open';
+                    openButton.onclick = () => openApp(url);
+
+                    card.appendChild(nameContainer);
+                    card.appendChild(openButton);
+                    container.appendChild(card);
+                });
+                
+                // Replace all [data-lucide] tags with SVG icons
+                lucide.createIcons();
+            });
+        </script>
+
+        <div id="app-list" class="flex flex-col space-y-3">
+            </div>
+
+    </div>
+
+    <footer class="mt-12 text-center text-sm text-slate-400 p-4 w-full">
+        <p class="mb-2">Project created by <strong class="text-cyan-400">SH HIMEL</strong>. **© 2025 - 2029**</p>
+        <div class="contact-btns flex justify-center gap-4">
+            <a href="mailto:samiulmnw9@gmail.com" class="text-blue-300 hover:text-blue-100 transition-colors flex items-center gap-1">
+                <i data-lucide="mail" class="w-4 h-4"></i> Email
+            </a>
+            <a href="https://wa.me/8801873228584" class="text-blue-300 hover:text-blue-100 transition-colors flex items-center gap-1">
+                <i data-lucide="phone" class="w-4 h-4"></i> WhatsApp
+            </a>
+        </div>
+    </footer>
+</body>
+</html>
