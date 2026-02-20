@@ -1,149 +1,266 @@
+
+
+```html
 <!DOCTYPE html>
-<html lang="en">
+<html lang="bn" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Super App Hub</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src="https://unpkg.com/lucide@latest"></script>
-    <style>
-        /* Custom styles for appearance and font */
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
-        
-        :root {
-            --primary-color: #00aaff;
-            --background-start: #0f172a; /* Slate-900 */
-            --background-end: #1e293b;   /* Slate-800 */
-        }
-        
-        body {
-            font-family: 'Inter', sans-serif;
-            min-height: 100vh;
-            background: linear-gradient(180deg, var(--background-start), var(--background-end));
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            padding: 20px;
-        }
-
-        .app-card {
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 10px 15px rgba(0, 0, 0, 0.2);
-            transition: transform 0.2s ease, background-color 0.2s ease;
-        }
-
-        .app-card:hover {
-            transform: translateY(-2px);
-            background-color: rgba(0, 170, 255, 0.15);
-        }
-
-        .open-btn {
-            background-color: var(--primary-color);
-            transition: background-color 0.2s ease, transform 0.1s ease;
-        }
-
-        .open-btn:hover {
-            background-color: #0077cc;
-        }
-        
-        /* Ensure all icons are rendered correctly */
-        [lucide] {
-            stroke: var(--primary-color);
-        }
-
-        /* Specific style for WhatsApp Web note */
-        .whatsapp-note {
-            font-size: 11px; /* Smaller font size */
-            color: #94a3b8; /* Slate-400 */
-            margin-top: 2px;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>রমজান সময়সূচী 2026 | বাংলাদেশ | Cyber SH Team</title>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--dp:#1a0a2e;--gold:#ffd700;--em:#00875a;--bg1:#0d0521;--bg2:#1a0a2e;--t1:#fff;--t2:#c9b3e8;--t3:#8a6db5;--gl:rgba(255,255,255,.06);--gl2:rgba(255,255,255,.1);--gb:rgba(255,255,255,.12);--sh:0 8px 32px rgba(0,0,0,.4);--gg:linear-gradient(135deg,#ffd700,#f0a500);--eg:linear-gradient(135deg,#00875a,#00c07f)}
+[data-theme="light"]{--bg1:#f4eff9;--bg2:#e8dff2;--t1:#1a0a2e;--t2:#5a3d7a;--t3:#7a5fa0;--gl:rgba(255,255,255,.7);--gl2:rgba(255,255,255,.85);--gb:rgba(26,10,46,.15);--sh:0 8px 32px rgba(0,0,0,.08)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Hind Siliguri',sans-serif;background:var(--bg1);color:var(--t1);min-height:100vh;overflow-x:hidden;transition:background .5s,color .5s}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:var(--bg1)}::-webkit-scrollbar-thumb{background:var(--gold);border-radius:4px}
+.stars{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0;overflow:hidden}
+.star{position:absolute;background:#fff;border-radius:50%;animation:tw var(--d) var(--dl) infinite ease-in-out}
+@keyframes tw{0%,100%{opacity:.12;transform:scale(.6)}50%{opacity:1;transform:scale(1.4)}}
+.bgmoon{position:fixed;top:25px;right:40px;width:90px;height:90px;border-radius:50%;box-shadow:16px -12px 0 0 var(--gold);opacity:.25;animation:mf 9s ease-in-out infinite;z-index:0;pointer-events:none}
+@keyframes mf{0%,100%{transform:translateY(0)}50%{transform:translateY(-20px) rotate(5deg)}}
+.lant{position:fixed;pointer-events:none;z-index:0;opacity:.18;animation:lr var(--d) var(--dl) infinite linear}
+.lant-b{width:16px;height:26px;background:var(--gg);border-radius:50% 50% 5px 5px;box-shadow:0 0 10px rgba(255,215,0,.3)}
+.lant-b::before{content:'';position:absolute;top:-6px;left:50%;transform:translateX(-50%);width:6px;height:8px;background:var(--gold);border-radius:50% 50% 0 0}
+.lant-b::after{content:'';position:absolute;top:-11px;left:50%;transform:translateX(-50%);width:2px;height:6px;background:var(--gold)}
+@keyframes lr{0%{transform:translateY(105vh);opacity:0}8%{opacity:.2}92%{opacity:.2}100%{transform:translateY(-10vh) rotate(8deg);opacity:0}}
+nav{position:sticky;top:0;z-index:100;background:rgba(13,5,33,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--gb);padding:7px 0}
+[data-theme="light"] nav{background:rgba(244,239,249,.88)}
+.nav-in{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:0 14px;flex-wrap:wrap;gap:5px}
+.nav-br{font-size:1rem;font-weight:700;color:var(--gold)}
+.nav-lk{display:flex;gap:2px;flex-wrap:wrap}
+.nav-lk a{color:var(--t2);text-decoration:none;padding:4px 10px;border-radius:16px;font-size:.82rem;transition:all .3s}
+.nav-lk a:hover,.nav-lk a.active{color:var(--gold);background:rgba(255,215,0,.1)}
+.nav-ac{display:flex;gap:5px}
+.bi{background:var(--gl);border:1px solid var(--gb);color:var(--t1);width:32px;height:32px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:.95rem;transition:all .3s}
+.bi:hover{background:rgba(255,215,0,.2);border-color:var(--gold)}
+header{position:relative;z-index:1;text-align:center;padding:45px 16px 25px}
+.cres{width:100px;height:100px;margin:0 auto 14px;position:relative;animation:cp 4s ease-in-out infinite}
+.cres .gl{position:absolute;top:0;left:0;width:100px;height:100px;border-radius:50%;background:radial-gradient(circle,rgba(255,215,0,.12),transparent 70%)}
+.cres .sh{width:80px;height:80px;border-radius:50%;box-shadow:14px -10px 0 0 var(--gold);position:absolute;top:10px;left:5px}
+@keyframes cp{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+.mt{font-size:2.4rem;font-weight:700;background:linear-gradient(135deg,var(--gold),#fff,var(--gold));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:gs 5s ease infinite;background-size:200% auto;line-height:1.3}
+@keyframes gs{0%,100%{background-position:0% center}50%{background-position:100% center}}
+.st{color:var(--t2);font-size:1rem;margin-top:5px}
+.mub{font-size:1.2rem;color:var(--gold);margin-top:10px;animation:gtx 2.5s ease-in-out infinite}
+@keyframes gtx{0%,100%{text-shadow:0 0 8px rgba(255,215,0,.2)}50%{text-shadow:0 0 22px rgba(255,215,0,.5),0 0 40px rgba(255,215,0,.2)}}
+.hi{display:flex;justify-content:center;gap:10px;margin-top:14px;flex-wrap:wrap}
+.hi .ch{background:var(--gl);backdrop-filter:blur(8px);border:1px solid var(--gb);padding:5px 14px;border-radius:18px;font-size:.85rem;color:var(--gold)}
+.rs{margin-top:10px;padding:8px 18px;border-radius:10px;display:inline-block;font-size:.9rem}
+.rs-d{background:rgba(0,135,90,.14);border:1px solid rgba(0,135,90,.3);color:var(--em)}
+.rs-b{background:rgba(255,215,0,.1);border:1px solid rgba(255,215,0,.25);color:var(--gold)}
+.con{max-width:1200px;margin:0 auto;padding:0 14px;position:relative;z-index:1}
+section{padding:30px 0}
+.sct{text-align:center;font-size:1.6rem;color:var(--gold);margin-bottom:22px}
+.sct::after{content:'✦';display:block;font-size:.8rem;margin-top:3px;opacity:.35}
+.gc{background:var(--gl);backdrop-filter:blur(12px);border:1px solid var(--gb);border-radius:14px;padding:20px;box-shadow:var(--sh);transition:transform .3s}
+.gc:hover{transform:translateY(-2px)}
+.ls{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:16px}
+.sw{position:relative;min-width:190px;flex:1;max-width:260px}
+.sw select{width:100%;padding:10px 34px 10px 12px;background:var(--gl2);border:2px solid var(--gb);border-radius:10px;color:var(--t1);font-family:'Hind Siliguri',sans-serif;font-size:.92rem;appearance:none;cursor:pointer;transition:border-color .3s}
+.sw select:focus{outline:none;border-color:var(--gold)}
+.sw::after{content:'▾';position:absolute;right:10px;top:50%;transform:translateY(-50%);color:var(--gold);pointer-events:none}
+.sw select option{background:var(--bg2);color:var(--t1)}
+.bmb{background:rgba(255,215,0,.12);color:var(--gold);border:1px solid rgba(255,215,0,.25);padding:9px 14px;border-radius:10px;cursor:pointer;font-family:'Hind Siliguri',sans-serif;font-size:.88rem;transition:all .3s}
+.bmb:hover,.bmb.sv{background:rgba(255,215,0,.25)}
+.th{text-align:center;margin-bottom:20px}
+.th h3{font-size:1.2rem;color:var(--gold)}
+.th p{color:var(--t2);font-size:.9rem;margin-top:3px}
+.pg{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px;margin-top:14px}
+.pc{text-align:center;padding:14px 8px;border-radius:12px;background:var(--gl);backdrop-filter:blur(8px);border:1px solid var(--gb);transition:all .3s;position:relative;overflow:hidden}
+.pc.act{border-color:var(--gold);box-shadow:0 0 16px rgba(255,215,0,.14)}
+.pc.act::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--gg)}
+.pc .pi{font-size:1.7rem;margin-bottom:5px}
+.pc .pn{font-size:.8rem;color:var(--t2);margin-bottom:2px}
+.pc .pt{font-size:1.3rem;font-weight:700}
+.pc.sc{border-color:rgba(0,135,90,.2)}.pc.sc .pt{color:var(--em)}
+.pc.ic{border-color:rgba(255,215,0,.2)}.pc.ic .pt{color:var(--gold)}
+.pc.urg{animation:up 1.2s ease-in-out infinite}
+@keyframes up{0%,100%{box-shadow:0 0 6px rgba(255,215,0,.12)}50%{box-shadow:0 0 24px rgba(255,215,0,.4)}}
+.cds{text-align:center;margin:22px 0}
+.cdl{font-size:1.1rem;color:var(--t2);margin-bottom:10px}
+.cdw{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.cdb{background:var(--gl2);border:1px solid var(--gb);border-radius:12px;padding:12px 16px;min-width:80px;text-align:center}
+.cdb .cn{font-size:2.2rem;font-weight:700;color:var(--gold);line-height:1}
+.cdb .cl{font-size:.75rem;color:var(--t2);margin-top:2px}
+.prw{margin-top:14px;background:rgba(255,255,255,.06);border-radius:7px;height:9px;overflow:hidden}
+.prf{height:100%;border-radius:7px;background:var(--gg);transition:width .8s}
+.pri{display:flex;justify-content:space-between;margin-top:4px;font-size:.78rem;color:var(--t3)}
+.cw{overflow-x:auto;border-radius:12px;border:1px solid var(--gb);background:var(--gl);backdrop-filter:blur(10px)}
+.ct{width:100%;border-collapse:collapse;min-width:650px}
+.ct th{background:rgba(255,215,0,.1);color:var(--gold);padding:9px 6px;font-weight:600;font-size:.82rem;border-bottom:2px solid var(--gb);white-space:nowrap;position:sticky;top:0;z-index:2}
+.ct td{padding:7px 5px;text-align:center;border-bottom:1px solid rgba(255,255,255,.04);font-size:.82rem;transition:background .3s}
+.ct tr:hover td{background:rgba(255,215,0,.04)}
+.ct tr.tod td{background:rgba(255,215,0,.12);font-weight:600}
+.ct tr.tod td:first-child{border-left:3px solid var(--gold)}
+.ct tr.pst td{opacity:.45}
+.sr{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:16px 0}
+.sb{padding:10px 20px;border-radius:22px;border:none;cursor:pointer;font-family:'Hind Siliguri',sans-serif;font-size:.88rem;font-weight:600;display:flex;align-items:center;gap:6px;transition:transform .3s}
+.sb:hover{transform:translateY(-2px)}
+.swa{background:#25D366;color:#fff}
+.sfb{background:#1877F2;color:#fff}
+.tabs{display:flex;gap:3px;justify-content:center;margin-bottom:16px;flex-wrap:wrap}
+.tb{padding:6px 14px;border-radius:16px;border:1px solid var(--gb);background:var(--gl);color:var(--t2);cursor:pointer;font-family:'Hind Siliguri',sans-serif;font-size:.83rem;transition:all .3s}
+.tb.act{background:rgba(255,215,0,.12);color:var(--gold);border-color:var(--gold)}
+.tc{display:none}.tc.act{display:block}
+.dc{margin-bottom:16px}
+.dc .ar{font-size:1.3rem;text-align:right;direction:rtl;color:var(--gold);line-height:2;margin:10px 0;padding:12px;background:rgba(255,215,0,.04);border-radius:8px;border:1px solid rgba(255,215,0,.08)}
+.dc .pr{color:var(--em);font-style:italic;margin:5px 0;font-size:.92rem}
+.dc .mn{color:var(--t2);font-size:.88rem;line-height:1.6}
+.dc h4{color:var(--gold);margin-bottom:6px;font-size:1rem}
+.ig{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.ic2{padding:16px;border-radius:12px;background:var(--gl);backdrop-filter:blur(8px);border:1px solid var(--gb)}
+.ic2 h4{color:var(--gold);margin-bottom:6px;font-size:.95rem}
+.ic2 p{color:var(--t2);font-size:.85rem;line-height:1.7}
+.tc2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.fg{margin-bottom:12px}
+.fg label{display:block;color:var(--t2);margin-bottom:4px;font-size:.88rem}
+.fg input{width:100%;padding:9px 12px;background:var(--gl2);border:2px solid var(--gb);border-radius:8px;color:var(--t1);font-family:'Hind Siliguri',sans-serif;font-size:.92rem;transition:border-color .3s}
+.fg input:focus{outline:none;border-color:var(--gold)}
+.zr{text-align:center;padding:14px;border-radius:10px;background:rgba(255,215,0,.06);border:1px solid rgba(255,215,0,.15);margin-top:14px}
+.zr .za{font-size:1.7rem;font-weight:700;color:var(--gold)}
+.fc{text-align:center;padding:20px;border:2px solid rgba(0,135,90,.2);border-radius:14px}
+.fig{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.fi{padding:8px;border-radius:6px;background:rgba(0,135,90,.06);border:1px solid rgba(0,135,90,.1)}
+.fi .fn{font-size:.82rem;color:var(--t2)}.fi .fp{font-size:1rem;font-weight:600;color:var(--em)}
+.trb ul{list-style:none;padding:0}
+.trb li{padding:6px 0;border-bottom:1px solid rgba(255,255,255,.03);color:var(--t2);display:flex;gap:6px;font-size:.88rem;line-height:1.5}
+.trb li::before{content:'☪';color:var(--gold);flex-shrink:0}
+/* Cyber SH Watermark */
+.wm{position:fixed;bottom:20px;right:20px;z-index:50;pointer-events:none;opacity:.15}
+.wm-c{width:100px;height:100px;border:3px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font-size:.7rem;font-weight:700;color:var(--gold);line-height:1.2;animation:wmr 20s linear infinite;padding:8px}
+@keyframes wmr{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}}
+.wm-t{animation:none;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)}
+/* Share Modal */
+.smodal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.7);z-index:200;align-items:center;justify-content:center;padding:16px}
+.smodal.show{display:flex}
+.scard{background:var(--bg2);border:2px solid var(--gold);border-radius:20px;max-width:420px;width:100%;padding:28px 22px;text-align:center;position:relative;overflow:hidden}
+.scard::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:var(--gg)}
+.scard .slogo{width:80px;height:80px;border:3px solid var(--gold);border-radius:50%;margin:0 auto 12px;display:flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:700;color:var(--gold);line-height:1.2;background:rgba(255,215,0,.08)}
+.scard h3{color:var(--gold);font-size:1.3rem;margin-bottom:6px}
+.scard .sinfo{color:var(--t2);font-size:.9rem;line-height:1.6;margin:10px 0}
+.scard .sinfo strong{color:var(--gold)}
+.scard .sbrand{color:var(--gold);font-size:.85rem;margin-top:12px;padding-top:10px;border-top:1px solid var(--gb)}
+.scard .sbtns{display:flex;gap:8px;justify-content:center;margin-top:14px;flex-wrap:wrap}
+.scard .closem{position:absolute;top:10px;right:14px;background:none;border:none;color:var(--t2);font-size:1.3rem;cursor:pointer}
+footer{position:relative;z-index:1;text-align:center;padding:30px 14px;border-top:1px solid var(--gb);margin-top:25px}
+.fb{display:inline-flex;align-items:center;gap:7px;background:var(--gg);color:#1a0a2e;padding:7px 18px;border-radius:22px;font-weight:700;font-size:.9rem;margin-bottom:10px}
+.fl{display:flex;justify-content:center;gap:10px;margin:10px 0}
+.fl a{color:var(--t2);text-decoration:none;font-size:1.2rem;transition:color .3s}
+.fl a:hover{color:var(--gold)}
+.fn2{color:var(--t3);font-size:.78rem;margin-top:8px;line-height:1.6}
+.fi2{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s}
+.fi2.vis{opacity:1;transform:translateY(0)}
+@media(max-width:768px){
+.mt{font-size:1.6rem}.st{font-size:.85rem}.pg{grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:7px}.pc .pt{font-size:1.1rem}.pc{padding:10px 5px}.cdb .cn{font-size:1.7rem}.cdb{min-width:65px;padding:8px 10px}.nav-lk a{padding:3px 7px;font-size:.76rem}section{padding:20px 0}.sct{font-size:1.25rem}.bgmoon{width:55px;height:55px;top:12px;right:12px;box-shadow:11px -8px 0 0 var(--gold)}.cres{width:70px;height:70px}.cres .sh{width:60px;height:60px;box-shadow:12px -9px 0 0 var(--gold);top:5px}.cres .gl{width:70px;height:70px}.hi{gap:5px}.hi .ch{font-size:.76rem;padding:4px 9px}.tc2{grid-template-columns:1fr}.nav-br{font-size:.85rem}.wm{bottom:10px;right:10px}.wm-c{width:70px;height:70px;font-size:.55rem;border-width:2px}
+}
+</style>
 </head>
-<body class="text-white">
+<body>
+<div class="stars" id="stbg"></div>
+<div class="bgmoon"></div>
+<div id="lbox"></div>
 
-    <h1 class="text-3xl sm:text-4xl font-extrabold mb-8 text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-600 tracking-wide">
-        🌐 Super App Hub
-    </h1>
+<!-- Cyber SH Team Watermark -->
+<div class="wm"><div class="wm-c"><span class="wm-t">Cyber<br>SH<br>Team</span></div></div>
 
-    <div class="w-full max-w-sm flex flex-col space-y-4">
-        
-        <script>
-            const apps = [
-                // Emojis removed from app names
-                ["Facebook", 'https://facebook.com', 'facebook'],
-                ["TikTok", 'https://www.tiktok.com', 'music-2'],
-                ["WhatsApp (Web)", 'https://web.whatsapp.com', 'message-circle'], 
-                ["Instagram", 'https://instagram.com', 'instagram'],
-                ["Google Search", 'https://google.com', 'search'],
-                ["LinkedIn", 'https://www.linkedin.com', 'linkedin'],
-                ["Pinterest", 'https://www.pinterest.com', 'pinterest'],
-                ["Twitter (X)", 'https://twitter.com', 'square-x'],
-                ["Cricbuzz", 'https://m.cricbuzz.com', 'cricket'],
-                ["Discord", 'https://discordapp.com', 'zap'],
-                ["Telegram", 'https://t.me', 'send'],
-                ["YouTube", 'https://m.youtube.com', 'youtube'],
-                ["Amazon", 'https://www.amazon.com', 'shopping-bag'],
-            ];
+<!-- Share Modal -->
+<div class="smodal" id="shareModal">
+<div class="scard">
+<button class="closem" onclick="closeShare()">✕</button>
+<div class="slogo">Cyber<br>SH<br>Team</div>
+<h3>☪ রমজান সময়সূচী 2026</h3>
+<div class="sinfo" id="shareInfo"></div>
+<div class="sbrand">⚡ Powered by Cyber SH Team ⚡</div>
+<div class="sbtns">
+<button class="sb swa" onclick="doShareWA()">📱 WhatsApp</button>
+<button class="sb sfb" onclick="doShareFB()">📘 Facebook</button>
+</div>
+</div>
+</div>
 
-            function openApp(url) {
-                // Using "_system" for mobile frameworks like AppGyver.
-                window.open(url, "_system"); 
-            }
+<nav>
+<div class="nav-in">
+<span class="nav-br">☪ রমজান 2026</span>
+<div class="nav-lk">
+<a href="#home" class="active">প্রধান</a>
+<a href="#schedule">সময়সূচী</a>
+<a href="#calendar">ক্যালেন্ডার</a>
+<a href="#dua">দোয়া</a>
+<a href="#zakat">যাকাত</a>
+<a href="#fazilat">ফজিলত</a>
+</div>
+<div class="nav-ac">
+<button class="bi" id="themeBtn" title="থিম">🌓</button>
+<button class="bi" id="soundBtn" title="সাউন্ড">🔇</button>
+</div>
+</div>
+</nav>
 
-            document.addEventListener('DOMContentLoaded', () => {
-                const container = document.getElementById('app-list');
-                
-                apps.forEach(([name, url, icon]) => {
-                    const card = document.createElement('div');
-                    card.className = 'app-card bg-slate-800/70 p-4 rounded-xl flex justify-between items-center border border-slate-700/50 cursor-pointer';
-                    
-                    const nameContainer = document.createElement('div');
-                    nameContainer.className = 'flex flex-col';
+<header id="home">
+<div class="cres"><div class="gl"></div><div class="sh"></div></div>
+<h1 class="mt">রমজান সময়সূচী 2026</h1>
+<p class="st">বাংলাদেশের সকল জেলার সেহরি, ইফতার ও নামাজের সময়</p>
+<p class="mub">☪ রমজান মুবারক ☪</p>
+<div id="stBox"></div>
+<div class="hi">
+<span class="ch" id="hH">📅 1 রমজান 1447</span>
+<span class="ch" id="hT">🕐 --:--:--</span>
+<span class="ch" id="hD">📆 19 ফেব্রুয়ারি 2026</span>
+</div>
+</header>
 
-                    const nameSpan = document.createElement('span');
-                    // Changed innerHTML to display only the name, as the icon is handled by lucide
-                    nameSpan.className = 'text-lg font-medium flex items-center gap-3 text-slate-100';
-                    nameSpan.innerHTML = `<i data-lucide="${icon}" class="w-5 h-5"></i> ${name}`;
-                    
-                    nameContainer.appendChild(nameSpan);
+<div class="con">
+<section id="schedule" class="fi2">
+<h2 class="sct">📍 আজকের সময়সূচী</h2>
+<div class="ls">
+<div class="sw"><select id="dvS"><option value="">বিভাগ নির্বাচন করুন</option></select></div>
+<div class="sw"><select id="dsS"><option value="">জেলা নির্বাচন করুন</option></select></div>
+<button class="bmb" id="bmB" onclick="togBM()">⭐ সংরক্ষণ</button>
+</div>
+<div class="th"><h3 id="tR"></h3><p id="tG"></p></div>
+<div class="pg" id="pG"></div>
+<div class="gc cds" style="margin-top:20px">
+<h3 class="cdl" id="cdL">পরবর্তী ওয়াক্ত</h3>
+<div class="cdw">
+<div class="cdb"><div class="cn" id="cH">00</div><div class="cl">ঘণ্টা</div></div>
+<div class="cdb"><div class="cn" id="cM">00</div><div class="cl">মিনিট</div></div>
+<div class="cdb"><div class="cn" id="cS">00</div><div class="cl">সেকেন্ড</div></div>
+</div>
+<div class="prw" style="margin-top:14px"><div class="prf" id="pB" style="width:0%"></div></div>
+<div class="pri"><span id="pS">-</span><span id="pE">-</span></div>
+</div>
+<div class="sr">
+<button class="sb swa" onclick="openShare()">📱 শেয়ার করুন</button>
+<button class="sb sfb" onclick="openShare()">📘 Facebook এ শেয়ার</button>
+</div>
+</section>
 
-                    // Add a special note for WhatsApp Web access in English
-                    if (name.includes("WhatsApp")) {
-                        const note = document.createElement('p');
-                        note.className = 'whatsapp-note ml-8';
-                        note.textContent = ' (Requires QR Code Scan to use)';
-                        nameContainer.appendChild(note);
-                    }
-                    
-                    const openButton = document.createElement('button');
-                    openButton.className = 'open-btn px-4 py-2 rounded-lg text-white font-semibold shadow-md hover:shadow-lg transition-all text-sm';
-                    openButton.textContent = 'Open';
-                    openButton.onclick = () => openApp(url);
+<section id="calendar" class="fi2">
+<h2 class="sct">📅 সম্পূর্ণ রমজান ক্যালেন্ডার 1447</h2>
+<p style="text-align:center;color:var(--t2);margin-bottom:10px" id="cLoc">ঢাকা জেলার সময়সূচী</p>
+<div class="cw" style="max-height:480px;overflow-y:auto">
+<table class="ct"><thead><tr><th>রমজান</th><th>তারিখ</th><th>বার</th><th>সেহরি</th><th>ফজর</th><th>সূর্যোদয়</th><th>যোহর</th><th>আসর</th><th>ইফতার</th><th>ইশা</th></tr></thead><tbody id="cBody"></tbody></table>
+</div>
+</section>
 
-                    card.appendChild(nameContainer);
-                    card.appendChild(openButton);
-                    container.appendChild(card);
-                });
-                
-                // Replace all [data-lucide] tags with SVG icons
-                lucide.createIcons();
-            });
-        </script>
-
-        <div id="app-list" class="flex flex-col space-y-3">
-            </div>
-
-    </div>
-
-    <footer class="mt-12 text-center text-sm text-slate-400 p-4 w-full">
-        <p class="mb-2">Project created by <strong class="text-cyan-400">SH HIMEL</strong>. **© 2025 - 2029**</p>
-        <div class="contact-btns flex justify-center gap-4">
-            <a href="mailto:samiulmnw9@gmail.com" class="text-blue-300 hover:text-blue-100 transition-colors flex items-center gap-1">
-                <i data-lucide="mail" class="w-4 h-4"></i> Email
-            </a>
-            <a href="https://wa.me/8801873228584" class="text-blue-300 hover:text-blue-100 transition-colors flex items-center gap-1">
-                <i data-lucide="phone" class="w-4 h-4"></i> WhatsApp
-            </a>
-        </div>
-    </footer>
-</body>
-</html>
+<section id="dua" class="fi2">
+<h2 class="sct">📿 দোয়া ও আমল</h2>
+<div class="tabs">
+<button class="tb act" onclick="sTab('tI',this)">ইফতারের দোয়া</button>
+<button class="tb" onclick="sTab('tS',this)">সেহরির নিয়ত</button>
+<button class="tb" onclick="sTab('tT',this)">তারাবীহ</button>
+</div>
+<div id="tI" class="tc act">
+<div class="gc dc"><h4>🤲 ইফতারের দোয়া</h4><div class="ar">اَللّٰهُمَّ اِنِّيْ لَكَ صُمْتُ وَبِكَ اٰمَنْتُ وَعَلَيْكَ تَوَكَّلْتُ وَعَلٰي رِزْقِكَ اَفْطَرْتُ</div><p class="pr">আল্লাহুম্মা ইন্নি লাকা সুমতু ওয়া বিকা আমানতু ওয়া আলাইকা তাওয়াক্কালতু ওয়া আলা রিযক্বিকা আফতারতু।</p><p class="mn">অর্থ: হে আল্লাহ! আমি তোমারই জন্য রোজা রেখেছি, তোমার উপর ঈমান এনেছি, তোমারই উপর ভরসা করেছি এবং তোমারই রিযিক দিয়ে ইফতার করছি।</p></div>
+<div class="gc dc"><h4>🤲 ইফতারের আরেকটি দোয়া</h4><div class="ar">ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ</div><p class="pr">যাহাবায যামাউ, ওয়াবতাল্লাতিল উরূকু, ওয়া সাবাতাল আজরু ইনশাআল্লাহ।</p><p class="mn">অর্থ: পিপাসা দূর হয়েছে, শিরাসমূহ সিক্ত হয়েছে এবং ইনশাআল্লাহ প্রতিদান নির্ধারিত হয়েছে। (আবু দাউদ)</p></div>
+</div>
+<div id="tS" class="tc">
+<div class="gc dc"><h4>🤲 রোজার নিয়ত</h4><div class="ar">وَبِصَوْمِ غَدٍ نَوَيْتُ مِنْ شَهْرِ رَمَضَانَ</div><p class="pr">ওয়া বিসাওমি গাদিন নাওয়াইতু মিন শাহরি রামাদান।</p><p class="mn">অর্থ: আমি রমজান মাসের আগামীকালের রোজা রাখার নিয়ত করলাম।</p></div>
+<div class="gc dc"><h4>📖 সেহরির ফজিলত</h4><p class="mn" style="padding:8px 0">রাসূলুল্লাহ (সাঃ) বলেছেন, <strong>"তোমরা সেহরি খাও, কারণ সেহরিতে বরকত আছে।"</strong> (বুখারী ও মুসলিম)</p></div>
+</div>
+<div id="tT" class="tc">
+<div class="gc trb"><h4 style="color:var(--gold);margin-bottom:8px">🕌 তারাবীহ নামাজের নিয়ম</h4><ul>
+<li>তারাবীহ নামাজ ইশার ফরজ ও সুন্নাতের পর পড়তে হয়</li>
+<li>হানাফি মাযহাব অনুযায়ী 20 রাকাত সুন্ন
